@@ -1,0 +1,791 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Коттеджный посёлок «Хуторок» в Краснодаре — коттеджный посёлок с закрытой территорией, бассейном и энергоэффективными домами от 80 до 140 м². Семейная ипотека от 5%.">
+  <title>Хуторок — коттеджный посёлок в Краснодаре</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Хуторок — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Хуторок</span>
+        <span class="brand-sub">коттеджный посёлок</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#about-village">О посёлке</a>
+        <a href="#catalog">Дома</a>
+        <a href="#developer">Застройщик</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="purchase.html">Условия покупки</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-cta">
+        <a class="header-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Шапка сайта">Записаться на просмотр</a>
+      </div>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img src="https://static.tildacdn.com/tild3264-6566-4665-b439-323330643666/_4.jpg" alt="" class="hero-img" fetchpriority="high">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow hero-eyebrow">Коттеджный посёлок в Краснодаре</p>
+      <h1 class="hero-title">Хуторок — пространство для вашей лучшей жизни</h1>
+      <p class="hero-lead">Вдохните свежий воздух, наслаждайтесь тишиной и уютом. Закрытая территория, просторные дома от 80 до 140 м², благоустроенные прогулочные зоны, детская площадка и бассейн — всё создано для вашего комфорта.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Первый экран — Подобрать участок">Подобрать участок</a>
+        <a class="btn btn-outline-light js-open-modal" href="#lead-modal" data-source="Первый экран — Записаться на просмотр">Записаться на просмотр</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">60</span>
+          <span class="stat-label">современных домов</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">от 4</span>
+          <span class="stat-label">соток участок</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">от 5%</span>
+          <span class="stat-label">семейная ипотека</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">10+</span>
+          <span class="stat-label">лет опыту застройщика</span>
+        </div>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#pains" aria-label="Прокрутить вниз">
+      <span>Листайте вниз</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M8 0V22M1 15L8 22L15 15" stroke="currentColor" stroke-width="1.2"/></svg>
+    </a>
+  </section>
+
+  <!-- Trust ribbon -->
+  <div class="trust-ribbon" aria-label="Ключевые преимущества">
+    <div class="container trust-ribbon-inner">
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L20 6V11C20 15.4 16.8 19.5 12 21C7.2 19.5 4 15.4 4 11V6L12 3Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 12L11 14L15 9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Закрытая территория 24/7</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3V21M7 7C7 5 9 3 12 3C15 3 17 5 17 7C17 9.5 15 10.5 12 11.5C9 12.5 7 13.5 7 16C7 18 9 20 12 20C15 20 17 18 17 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Низкие коммунальные платежи</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10.5L12 3L21 10.5V21H15V14H9V21H3V10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span>Дома от 80 до 140 м²</span>
+      </div>
+      <div class="trust-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17L9 11L13 15L20 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 7H20V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>10+ лет опыта застройщика</span>
+      </div>
+    </div>
+  </div>
+  <!-- Pains -->
+  <section class="section section-soft" id="pains">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow">Знакомые сомнения</p>
+          <h2 class="section-title">Покупка загородного дома — важное решение.<br><span class="title-accent">Мы понимаем ваши опасения</span></h2>
+        </div>
+        <p class="section-lead">И заранее продумали ответы на них — в самом проекте посёлка, а не только в рекламных обещаниях.</p>
+      </div>
+      <div class="cards-grid cards-grid-3">
+        <article class="pain-card">
+          <div class="pain-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3V6M12 18V21M4.2 7.2L6.3 9.3M17.7 14.7L19.8 16.8M3 12H6M18 12H21M4.2 16.8L6.3 14.7M17.7 9.3L19.8 7.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="card-title">«Боюсь купить дом с скрытыми дефектами»</h3>
+          <p class="card-text">В загородной недвижимости часто всплывают проблемы после покупки — плохая теплоизоляция, слабые коммуникации, некачественные материалы. Не хочется платить за переделки и жить на стройке ещё год.</p>
+        </article>
+        <article class="pain-card">
+          <div class="pain-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C7 17 4 13.5 4 9.5C4 6.5 6.5 4 9.5 4C10.9 4 12.2 4.6 13.1 5.6C14 4.6 15.3 4 16.7 4C19.6 4 22 6.5 22 9.5C22 14.5 17.5 18 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="card-title">«Переживаю за инфраструктуру и безопасность»</h3>
+          <p class="card-text">Многие посёлки обещают «всё включено», а на деле — грунтовые дороги, отсутствие охраны и пустырь вместо детской площадки. Хочется, чтобы дети гуляли спокойно, а въезд был только для своих.</p>
+        </article>
+        <article class="pain-card">
+          <div class="pain-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7H20V17H4V7Z" stroke="currentColor" stroke-width="1.5"/><path d="M4 10H20" stroke="currentColor" stroke-width="1.5"/><path d="M7 14H10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="card-title">«Не понимаю, как оформить ипотеку на дом»</h3>
+          <p class="card-text">Банки неохотно кредитуют частные дома, ставки выше, условия запутанные. Страшно переплатить, получить отказ или увязнуть в документах без понятной поддержки.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions -->
+  <section class="section" id="solutions">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow">Как мы это решаем</p>
+          <h2 class="section-title">«Хуторок» спроектирован так, <span class="title-accent">чтобы вам было спокойно</span></h2>
+        </div>
+        <p class="section-lead">От фундамента до охраны въезда — каждый элемент посёлка отвечает за качество жизни вашей семьи.</p>
+      </div>
+      <div class="solutions-grid">
+        <article class="solution-card">
+          <div class="solution-media">
+            <img src="https://static.tildacdn.com/tild3062-6366-4461-b463-323630393364/enhanced_krea-edit_3.jpg" alt="Современный коттедж с панорамными окнами" loading="lazy">
+          </div>
+          <div class="solution-body">
+            <p class="solution-number">01</p>
+            <h3 class="card-title">Качество, подтверждённое опытом</h3>
+            <p class="card-text">Застройщик работает более 10 лет и построил свыше 35 000 м² жилья. Мы используем энергоэффективные материалы и продуманные инженерные решения: дома тёплые, долговечные и экономичные в содержании.</p>
+            <ul class="check-list">
+              <li>Тепловые насосы и автономные системы — без газа</li>
+              <li>Энергоэффективная конструкция, низкие счета за отопление</li>
+              <li>Прозрачные этапы строительства и готовые объекты в портфолио</li>
+            </ul>
+          </div>
+        </article>
+        <article class="solution-card solution-card-reverse">
+          <div class="solution-media">
+            <img src="https://static.tildacdn.com/tild6461-6131-4963-b838-363033333238/_2.jpg" alt="Бассейн и зона отдыха на территории загородного посёлка" loading="lazy">
+          </div>
+          <div class="solution-body">
+            <p class="solution-number">02</p>
+            <h3 class="card-title">Закрытая территория с собственной инфраструктурой</h3>
+            <p class="card-text">«Хуторок» — коттеджный посёлок, где инфраструктура работает на жителей, а не на случайный поток. Въезд по пропускам, видеонаблюдение и прогулочные пространства, в которых приятно жить каждый день.</p>
+            <ul class="check-list">
+              <li>Видеонаблюдение, контроль доступа, спокойствие за детей</li>
+              <li>Бетонные дороги и благоустройство — с первого дня</li>
+              <li>Бассейн, детская и спортивная площадки, экотропы в зелёной зоне</li>
+            </ul>
+          </div>
+        </article>
+        <article class="solution-card">
+          <div class="solution-media">
+            <img src="https://static.tildacdn.com/tild3861-3133-4135-b239-326262623762/IMG_6128.jpg" alt="Счастливая семья обсуждает покупку дома" loading="lazy">
+          </div>
+          <div class="solution-body">
+            <p class="solution-number">03</p>
+            <h3 class="card-title">Помощь с ипотекой и понятные условия покупки</h3>
+            <p class="card-text">Вы не остаётесь один на один с банками и документами. Наш специалист объяснит варианты, поможет собрать пакет документов и подберёт программу под вашу ситуацию.</p>
+            <ul class="check-list">
+              <li>Семейная ипотека от 5%, работа с ведущими банками России</li>
+              <li>Принимаем сертификаты переселенцев и другие законные формы оплаты</li>
+              <li>Бесплатная консультация по ипотеке — без скрытых комиссий</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- About village / highlights -->
+  <section class="section section-dark" id="about-village">
+    <div class="container about-layout">
+      <div class="about-media">
+        <div class="about-photo about-photo-main">
+          <img src="https://static.tildacdn.com/tild3332-6433-4433-b633-393463373935/_1.jpg" alt="Коттедж в окружении зелени в Хуторке" loading="lazy">
+        </div>
+        <div class="about-photo about-photo-inset">
+          <img src="https://static.tildacdn.com/tild6262-3166-4563-a636-356162346235/Untitled-5.jpg" alt="Просторная гостиная с панорамными окнами" loading="lazy">
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-big">35 000+ м²</span>
+          <span class="about-badge-text">построенного жилья за 10 лет</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow eyebrow-light">О посёлке</p>
+        <h2 class="section-title section-title-light">Место, где природа и комфорт <span class="title-accent-light">становятся вашим everyday</span></h2>
+        <p class="about-lead">«Хуторок» — современный коттеджный посёлок в экологически чистом Прикубанском районе Краснодара. Здесь вы живёте в своём доме, но с комфортом продуманной среды: безопасная территория, прогулочные зоны, места для спорта и отдыха детей.</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8 7 5 10.5 5 14.5C5 18.6 8.1 22 12 22C15.9 22 19 18.6 19 14.5C19 10.5 16 7 12 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <div>
+              <h4>Экология и воздух</h4>
+              <p>Зелёная зона, экотропы и тишина — без шума магистралей, но с удобным выездом в город.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 12H7L9 7L13 17L15 12H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h4>Автономные коммуникации</h4>
+              <p>Тепловые насосы, энергоэффективные системы и стабильные сети — комфорт без зависимости от газа.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 9.5L14 14.5M6 21V19C6 17.3 7.3 16 9 16M18 3V5C18 6.7 16.7 8 15 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <h4>Среда для семьи</h4>
+              <p>Детская и спортивная площадки, бассейн и зоны отдыха — только для жителей посёлка и их гостей.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <span class="about-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 18H20M6 18V10L10 6V18M10 18V8L14 5V18M14 18V10L18 7V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h4>Бетонные дороги</h4>
+              <p>Не «когда-нибудь потом», а с первого дня — удобный подъезд в любую погоду и чистый автомобиль.</p>
+            </div>
+          </div>
+        </div>
+        <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Блок о посёлке">Записаться на экскурсию</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="section section-soft" id="catalog">
+    <div class="container">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow">Варианты домов</p>
+          <h2 class="section-title">Выберите уровень готовности, <span class="title-accent">который подходит вам</span></h2>
+          <p class="section-lead">От свободной планировки до дома «заезжай и живи». Площадь домов — от 80 до 140 м² на участках от 4 соток.</p>
+        </div>
+        <div class="section-head-note">
+          <span class="note-pill">Финальная очередь</span>
+          <p>В продаже осталось <strong class="js-homes-left">12</strong> домов</p>
+        </div>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="house-card">
+          <div class="house-card-media">
+            <img src="https://static.tildacdn.com/tild3164-3735-4264-a536-336631356632/Untitled-6.jpg" alt="Коттедж в варианте Black Box" loading="lazy">
+            <span class="house-tag">От 8,9 млн ₽</span>
+          </div>
+          <div class="house-card-body">
+            <p class="house-type">Black Box</p>
+            <h3 class="house-title">Черновой ремонт</h3>
+            <p class="house-text">Дом готов к чистовой отделке. Стены, крыша, окна, коммуникации — всё сделано. Вы сами выбираете планировку, материалы и дизайн под свою семью.</p>
+            <ul class="house-meta">
+              <li><span>Площадь</span><strong>80–140 м²</strong></li>
+              <li><span>Участок</span><strong>от 4 соток</strong></li>
+              <li><span>Срок</span><strong>готов к отделке</strong></li>
+            </ul>
+            <div class="house-card-actions">
+              <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Каталог — Black Box">Записаться на просмотр</a>
+              <button class="btn-link js-open-modal" data-source="Каталог — Black Box (подробнее)" data-interest="Black Box">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="house-card">
+          <div class="house-card-media">
+            <img src="https://static.tildacdn.com/tild3564-3866-4130-b130-346236363464/Untitled-9.jpg" alt="Интерьер дома в варианте White Box" loading="lazy">
+            <span class="house-tag">От 10,4 млн ₽</span>
+          </div>
+          <div class="house-card-body">
+            <p class="house-type">White Box</p>
+            <h3 class="house-title">Предчистовая отделка</h3>
+            <p class="house-text">Стены выровнены, стяжка пола готова, разводка подведена. Остаётся выбрать финишную отделку — и вы въезжаете в дом, созданный под ваш вкус.</p>
+            <ul class="house-meta">
+              <li><span>Площадь</span><strong>80–140 м²</strong></li>
+              <li><span>Участок</span><strong>от 4 соток</strong></li>
+              <li><span>Срок</span><strong>быстрый финиш</strong></li>
+            </ul>
+            <div class="house-card-actions">
+              <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Каталог — White Box">Записаться на просмотр</a>
+              <button class="btn-link js-open-modal" data-source="Каталог — White Box (подробнее)" data-interest="White Box">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="house-card house-card-featured">
+          <div class="house-card-media">
+            <img src="https://static.tildacdn.com/tild3966-3236-4563-b236-643235663637/_2__.jpg" alt="Готовая гостиная в доме с отделкой Standard" loading="lazy">
+            <span class="house-tag">От 11,9 млн ₽</span>
+            <span class="house-badge">Популярный выбор</span>
+          </div>
+          <div class="house-card-body">
+            <p class="house-type">Standard</p>
+            <h3 class="house-title">Стандартный ремонт</h3>
+            <p class="house-text">Полностью готов к проживанию. Качественные материалы, нейтральная палитра и продуманная планировка — можно завозить мебель и жить.</p>
+            <ul class="house-meta">
+              <li><span>Площадь</span><strong>80–140 м²</strong></li>
+              <li><span>Участок</span><strong>от 4 соток</strong></li>
+              <li><span>Срок</span><strong>готов к въезду</strong></li>
+            </ul>
+            <div class="house-card-actions">
+              <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Каталог — Standard">Записаться на просмотр</a>
+              <button class="btn-link js-open-modal" data-source="Каталог — Standard (подробнее)" data-interest="Standard">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="house-card">
+          <div class="house-card-media">
+            <img src="https://static.tildacdn.com/tild3862-3431-4563-a335-386665623562/_Untitled-7.jpg" alt="Интерьер дома с дизайнерской отделкой" loading="lazy">
+            <span class="house-tag">От 13,9 млн ₽</span>
+          </div>
+          <div class="house-card-body">
+            <p class="house-type">Design</p>
+            <h3 class="house-title">Дизайнерский ремонт</h3>
+            <p class="house-text">Авторский дизайн-проект, премиальные материалы и готовая меблировка ключевых зон. Эстетика, о которой не нужно думать — просто приезжайте и живите.</p>
+            <ul class="house-meta">
+              <li><span>Площадь</span><strong>100–140 м²</strong></li>
+              <li><span>Участок</span><strong>от 5 соток</strong></li>
+              <li><span>Срок</span><strong>заезжай и живи</strong></li>
+            </ul>
+            <div class="house-card-actions">
+              <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Каталог — Design">Записаться на просмотр</a>
+              <button class="btn-link js-open-modal" data-source="Каталог — Design (подробнее)" data-interest="Design">Подробнее</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="catalog-note">* Указанная стоимость ориентировочная. Точную цену дома и участка под ваш бюджет рассчитаем на консультации.</p>
+    </div>
+  </section>
+  <!-- Mortgage / offer strip -->
+  <section class="offer-strip">
+    <div class="container offer-strip-inner">
+      <div class="offer-strip-text">
+        <p class="eyebrow eyebrow-light">Финансовые инструменты</p>
+        <h2 class="offer-strip-title">Семейная ипотека от 5% — подберём программу под вашу ситуацию</h2>
+        <p class="offer-strip-lead">Работаем с ведущими банками России. Поможем с семейной и стандартной ипотекой, подскажем, как использовать сертификат переселенца. Консультация бесплатная.</p>
+      </div>
+      <div class="offer-strip-actions">
+        <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Полоса — Ипотека" data-interest="Консультация по ипотеке">Получить консультацию по ипотеке</a>
+        <p class="microtext microtext-light">Специалист подберёт программу. Без скрытых комиссий.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Developer -->
+  <section class="section" id="developer">
+    <div class="container developer-layout">
+      <div class="developer-content">
+        <p class="eyebrow">О застройщике</p>
+        <h2 class="section-title">Выбирая нашу компанию, вы выбираете <span class="title-accent">качество, надёжность и современный подход</span></h2>
+        <p class="section-lead">Мы строим не просто дома — мы создаём среду, в которой семьям комфортно жить годами. За каждым проектом стоит опыт, репутация и внимание к деталям.</p>
+        <div class="developer-points">
+          <div class="dev-point">
+            <div class="dev-point-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L14 8H20L15 12L17 18L12 14L7 18L9 12L4 8H10L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Новые технологии строительства</h3>
+              <p>Энергоэффективные материалы, тепловые насосы и продуманные инженерные решения — дом тёплый зимой и прохладный летом.</p>
+            </div>
+          </div>
+          <div class="dev-point">
+            <div class="dev-point-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 7V3M16 7V3M4 9H20M5 5H19V20H5V5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h3>Опыт и надёжность</h3>
+              <p>Более 10 лет на рынке, свыше 35 000 м² построенного жилья. Мы знаем, как строить дома, которые служат десятилетиями.</p>
+            </div>
+          </div>
+          <div class="dev-point">
+            <div class="dev-point-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C7 17 4 13.5 4 9.5C4 6.5 6.5 4 9.5 4C10.9 4 12.2 4.6 13.1 5.6C14 4.6 15.3 4 16.7 4C19.6 4 22 6.5 22 9.5C22 14.5 17.5 18 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Социальная ответственность</h3>
+              <p>Поддерживаем экологические инициативы и развиваем инфраструктуру района, в котором строим. Нам важно, каким будет место через годы.</p>
+            </div>
+          </div>
+          <div class="dev-point">
+            <div class="dev-point-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12L11 14L15 9.5M12 3L20 6V11C20 15.4 16.8 19.5 12 21C7.2 19.5 4 15.4 4 11V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Надёжность, подтверждённая делом</h3>
+              <p>Безупречная репутация и сотни довольных клиентов. Мы показываем готовые объекты и честно рассказываем о каждом этапе.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="developer-media">
+        <div class="developer-photo">
+          <img src="https://static.tildacdn.com/tild3938-3936-4636-b938-363665643735/_Untitled-6.jpg" alt="Готовый коттедж в посёлке Хуторок" loading="lazy">
+        </div>
+        <div class="developer-card">
+          <p class="developer-card-quote">«Мы строим дома, в которых сами хотели бы жить: тёплые, красивые, с продуманной средой вокруг».</p>
+          <p class="developer-card-name">Команда Хуторка</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Reviews -->
+  <section class="section section-soft" id="reviews">
+    <div class="container">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow">Отзывы жителей</p>
+          <h2 class="section-title">Истории семей, которые <span class="title-accent">уже живут</span> в наших посёлках</h2>
+          <p class="section-lead">Нам важно не просто сдать дом, а чтобы в нём действительно хорошо жилось. Вот что говорят собственники.</p>
+        </div>
+        <div class="reviews-score">
+          <div class="score-badge">
+            <span class="score-number">4,9</span>
+            <span class="score-stars" aria-label="Рейтинг 4,9 из 5">★★★★★</span>
+          </div>
+          <p class="score-label">средняя оценка по отзывам</p>
+        </div>
+      </div>
+
+      <div class="reviews-layout">
+        <article class="review-featured">
+          <div class="review-featured-media">
+            <img src="https://static.tildacdn.com/tild3161-6463-4834-b665-643038663962/_Untitled-8.jpg" alt="Дом и территория коттеджного посёлка Хуторок" loading="lazy">
+            <button class="video-play" type="button" id="video-play-btn" aria-label="Воспроизвести видеоотзыв" data-video="" data-video-note="Видеоотзыв будет добавлен. Оставьте заявку — мы пришлём материалы и расскажем о посёлке лично.">
+              <span class="video-play-icon" aria-hidden="true">
+                <svg width="26" height="30" viewBox="0 0 24 28" fill="none"><path d="M3 2L22 14L3 26V2Z" fill="currentColor"/></svg>
+              </span>
+              <span class="video-play-text">Смотреть видеоотзыв</span>
+            </button>
+          </div>
+          <div class="review-featured-body">
+            <p class="review-tag">Видеоотзыв собственника</p>
+            <h3 class="review-title">«Дети наконец-то гуляют на улице, а мы — спокойно»</h3>
+            <p class="review-text">Семья Кравченко переехала из квартиры в Краснодаре в дом в нашем предыдущем посёлке. В отзыве рассказывают, как выбирали участок, почему важно было иметь закрытую территорию и сколько на самом деле выходят коммунальные платежи с тепловым насосом.</p>
+            <div class="review-author">
+              <img class="review-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Андрей Кравченко" loading="lazy">
+              <div>
+                <p class="review-name">Семья Кравченко</p>
+                <p class="review-meta">переехали в 2024 году, дом 120 м²</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="reviews-list">
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-author">
+                <img class="review-avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Елена М." loading="lazy">
+                <div>
+                  <p class="review-name">Елена М.</p>
+                  <p class="review-meta">мама двоих детей</p>
+                </div>
+              </div>
+              <span class="review-stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-text">«Самое ценное для меня — безопасность. Территория закрытая, на площадке дети одни гуляют, и я не нервничаю. Дороги нормальные, не как в других посёлках, где после дождя месиво. По ипотеке помогли разобраться, хотя я думала, что на дом это сложно».</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-author">
+                <img class="review-avatar" src="https://randomuser.me/api/portraits/men/46.jpg" alt="Дмитрий С." loading="lazy">
+                <div>
+                  <p class="review-name">Дмитрий С.</p>
+                  <p class="review-meta">предприниматель</p>
+                </div>
+              </div>
+              <span class="review-stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-text">«Смотрел несколько посёлков под Краснодаром. Здесь понравилось, что всё честно: показали дом, рассказали про материалы, дали пообщаться с инженером. Тепловой насос — отдельное удовольствие, зимой в доме тепло, а счета адекватные».</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <div class="review-author">
+                <img class="review-avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Анна и Игорь" loading="lazy">
+                <div>
+                  <p class="review-name">Анна и Игорь</p>
+                  <p class="review-meta">молодая семья</p>
+                </div>
+              </div>
+              <span class="review-stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+            <p class="review-text">«Брали white box, потому что хотели свой дизайн. Порадовало, что стены реально ровные, не пришлось переделывать. На экскурсии нам всё спокойно показали, без давления. В итоге выбрали участок у зелёной зоны — лучший выбор».</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CTA / Lead form -->
+  <section class="section cta-section" id="lead">
+    <div class="container cta-layout">
+      <div class="cta-content">
+        <p class="eyebrow">Запишитесь на просмотр</p>
+        <h2 class="section-title">Приезжайте, посмотрите и почувствуйте <span class="title-accent">атмосферу Хуторка</span></h2>
+        <p class="section-lead">В продаже осталось ограниченное количество домов в финальной очереди. Запишитесь на экскурсию — покажем презентационный дом, расскажем о финансовых инструментах и подберём участок под ваш бюджет.</p>
+
+        <div class="cta-perks">
+          <div class="perk">
+            <span class="perk-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12L11 14L15 9.5M12 3L20 6V11C20 15.4 16.8 19.5 12 21C7.2 19.5 4 15.4 4 11V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Экскурсия по посёлку и показ презентационного дома</span>
+          </div>
+          <div class="perk">
+            <span class="perk-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12L11 14L15 9.5M12 3L20 6V11C20 15.4 16.8 19.5 12 21C7.2 19.5 4 15.4 4 11V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Подбор участка и дома под ваш бюджет и состав семьи</span>
+          </div>
+          <div class="perk">
+            <span class="perk-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12L11 14L15 9.5M12 3L20 6V11C20 15.4 16.8 19.5 12 21C7.2 19.5 4 15.4 4 11V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Бесплатная консультация по семейной ипотеке от 5%</span>
+          </div>
+        </div>
+
+        <div class="urgency-card">
+          <div class="urgency-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <p class="urgency-title">Осталось <span class="js-homes-left">12</span> домов в финальной очереди</p>
+            <p class="urgency-text">Условия по семейной ипотеке и выбор участков актуальны на <span id="urgency-date">ближайший месяц</span>. Запишитесь заранее, чтобы выбрать удобное время.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card" id="form-card">
+        <p class="form-card-eyebrow">Заявка на просмотр</p>
+        <h3 class="form-card-title">Подберём дом и ответим на вопросы</h3>
+        <p class="form-card-sub">Оставьте контакты — менеджер свяжется с вами в течение рабочего дня, чтобы согласовать время экскурсии.</p>
+        <form class="lead-form" id="lead-form" novalidate>
+          <input type="hidden" name="source" id="lead-source" value="Форма на странице">
+          <input type="hidden" name="interest" id="lead-interest" value="">
+          <div class="field">
+            <label class="field-label" for="lead-name">Ваше имя</label>
+            <input class="field-input" type="text" id="lead-name" name="name" autocomplete="name" placeholder="Например, Анна" required>
+            <p class="field-error" id="err-name" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="lead-phone">Телефон</label>
+            <input class="field-input" type="tel" id="lead-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <p class="field-error" id="err-phone" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="lead-comment">Комментарий <span class="field-optional">(необязательно)</span></label>
+            <textarea class="field-input field-textarea" id="lead-comment" name="comment" rows="3" placeholder="Например: интересует дом 120 м², стандартная отделка"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Записаться на просмотр</button>
+          <p class="microtext">Экскурсия по посёлку, показ презентационного дома, ответы на все вопросы. Занимает 1–1,5 часа. Нажимая кнопку, вы соглашаетесь с <a href="#" class="policy-link" id="policy-link-inline">политикой обработки персональных данных</a>.</p>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- Contacts -->
+  <section class="section section-soft" id="contacts">
+    <div class="container contacts-layout">
+      <div class="contacts-info">
+        <p class="eyebrow">Контакты</p>
+        <h2 class="section-title">Приезжайте в офис продаж <span class="title-accent">или позвоните нам</span></h2>
+        <p class="section-lead">Покажем посёлок, ответим на вопросы и поможем подобрать дом. Экскурсии проводим по предварительной записи — так мы уделим вам достаточно времени.</p>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Адрес офиса продаж</p>
+              <p class="contact-value">г. Краснодар, Прикубанский округ, ул. Пригородная, 250</p>
+              <p class="contact-note">Посёлок «Хуторок» — 15 минут от центра Краснодара</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 4H10L11 9L8.5 10.5C9.5 12.5 11 14 13 15L14.5 12.5L20 14V18C20 19.1 19.1 20 18 20C10.3 20 4 13.7 4 6C4 4.9 4.9 4 6 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Телефон</p>
+              <p class="contact-value"><a class="contact-link" href="tel:+78612005544">+7 (861) 200-55-44</a></p>
+              <p class="contact-note">Звонок по России бесплатный</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6H20V18H4V6Z" stroke="currentColor" stroke-width="1.5"/><path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value"><a class="contact-link" href="mailto:sales@hutorok-krd.ru">sales@hutorok-krd.ru</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <p class="contact-label">Часы работы офиса продаж</p>
+              <p class="contact-value">Ежедневно с 9:00 до 19:00</p>
+              <p class="contact-note">Экскурсии по посёлку — по предварительной записи</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contacts-actions">
+          <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Блок контактов">Подобрать участок</a>
+          <a class="btn btn-outline" href="https://yandex.ru/maps/?text=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9F%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20250" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+        </div>
+        <p class="microtext">Бесплатная консультация, подбор под ваш бюджет и требования. Ни к чему не обязывает.</p>
+      </div>
+
+      <div class="contacts-map">
+        <div class="map-card">
+          <iframe
+            title="Карта — Хуторок, Краснодар"
+            src="https://yandex.ru/map-widget/v1/?ll=39.010000%2C45.090000&z=12&pt=39.010000,45.090000,pm2rdm"
+            width="100%" height="100%" frameborder="0" allowfullscreen="true"
+            loading="lazy"></iframe>
+        </div>
+        <p class="map-caption">Точное расположение и маршрут до презентационного дома подскажем при записи на просмотр.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Хуторок</span>
+        </div>
+        <p class="footer-tagline">Коттеджный посёлок в Краснодаре. Пространство для вашей лучшей жизни.</p>
+        <p class="footer-legal">Информация на сайте не является публичной офертой. Актуальные цены и наличие уточняйте у менеджера.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Навигация</p>
+        <a href="#about-village">О посёлке</a>
+        <a href="#catalog">Дома</a>
+        <a href="#developer">Застройщик</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Покупателям</p>
+        <a href="purchase.html">Условия покупки</a>
+        <a href="faq.html">Вопросы и ответы</a>
+        <a href="#" id="policy-link-footer">Политика конфиденциальности</a>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-nav-title">Связаться с нами</p>
+        <a class="footer-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <p class="footer-contact-line">sales@hutorok-krd.ru</p>
+        <p class="footer-contact-line">Краснодар, ул. Пригородная, 250</p>
+        <p class="footer-contact-line">Ежедневно 9:00–19:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «Хуторок». Все права защищены.</p>
+      <p>Сделано с заботой о вашей будущей жизни.</p>
+    </div>
+  </footer>
+  <!-- Modal: lead form -->
+  <div class="modal" id="lead-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Заявка</p>
+      <h3 class="form-card-title" id="modal-title">Запишитесь на просмотр посёлка</h3>
+      <p class="form-card-sub" id="modal-sub">Оставьте контакты — менеджер свяжется с вами, чтобы согласовать удобное время экскурсии и ответить на вопросы.</p>
+      <form class="lead-form" id="modal-form" novalidate>
+        <input type="hidden" name="source" id="modal-source" value="Модальное окно">
+        <input type="hidden" name="interest" id="modal-interest" value="">
+        <div class="field">
+          <label class="field-label" for="modal-name">Ваше имя</label>
+          <input class="field-input" type="text" id="modal-name" name="name" autocomplete="name" placeholder="Например, Анна" required>
+          <p class="field-error" id="modal-err-name" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-phone">Телефон</label>
+          <input class="field-input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <p class="field-error" id="modal-err-phone" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-comment">Комментарий <span class="field-optional">(необязательно)</span></label>
+          <textarea class="field-input field-textarea" id="modal-comment" name="comment" rows="3" placeholder="Что для вас важно: площадь, отделка, ипотека?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="modal-submit-btn">Записаться на просмотр</button>
+        <p class="microtext" id="modal-microtext">Экскурсия по посёлку, показ презентационного дома, ответы на все вопросы. Занимает 1–1,5 часа.</p>
+        <p class="form-status" id="modal-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: policy -->
+  <div class="modal" id="policy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="policy-title">
+    <div class="modal-overlay" id="policy-overlay"></div>
+    <div class="modal-dialog modal-dialog-wide">
+      <button class="modal-close" id="policy-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Документ</p>
+      <h3 class="form-card-title" id="policy-title">Политика обработки персональных данных</h3>
+      <div class="policy-text">
+        <p>Настоящая политика определяет порядок обработки персональных данных посетителей сайта коттеджного посёлка «Хуторок» (далее — Оператор).</p>
+        <p><strong>Какие данные мы собираем:</strong> имя, номер телефона, комментарий к заявке, а также технические данные (cookie, параметры браузера) при посещении сайта.</p>
+        <p><strong>Цель обработки:</strong> обработка заявок, обратная связь, консультация по объектам недвижимости и условиям покупки, улучшение работы сайта.</p>
+        <p><strong>Правовое основание:</strong> согласие пользователя, выраженное при отправке формы на сайте.</p>
+        <p><strong>Хранение и передача:</strong> данные хранятся на защищённых серверах и не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ, или когда это необходимо для оказания услуги (например, банку при оформлении ипотеки — только с вашего согласия).</p>
+        <p><strong>Ваши права:</strong> вы можете запросить уточнение, обновление или удаление своих персональных данных, написав на <a class="contact-link" href="mailto:sales@hutorok-krd.ru">sales@hutorok-krd.ru</a> или позвонив по телефону <a class="contact-link" href="tel:+78612005544">+7 (861) 200-55-44</a>.</p>
+        <p>Отправляя форму на сайте, вы подтверждаете согласие с настоящей политикой.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video modal -->
+  <div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Видеоотзыв">
+    <div class="modal-overlay" id="video-overlay"></div>
+    <div class="modal-dialog modal-dialog-video">
+      <button class="modal-close modal-close-light" id="video-close" aria-label="Закрыть видео" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div class="video-frame-wrap">
+        <iframe id="video-frame" src="" title="Видеоотзыв собственника" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile sticky CTA -->
+  <div class="mobile-cta" id="mobile-cta">
+    <a class="btn btn-primary btn-full js-open-modal" href="#lead-modal" data-source="Мобильная кнопка">Записаться на просмотр</a>
+  </div>
+
+  <button class="to-top" id="to-top" aria-label="Наверх" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11L12 5L18 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

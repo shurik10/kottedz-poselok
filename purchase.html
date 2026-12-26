@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Условия покупки дома в коттеджном посёлке «Хуторок» в Краснодаре: этапы сделки, способы оплаты, ипотека, сертификаты и документы.">
+  <title>Условия покупки — Хуторок</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Хуторок — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Хуторок</span>
+        <span class="brand-sub">коттеджный посёлок</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about-village">О посёлке</a>
+        <a href="index.html#catalog">Дома</a>
+        <a href="index.html#developer">Застройщик</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="purchase.html" aria-current="page">Условия покупки</a>
+        <a href="faq.html">FAQ</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <div class="header-cta">
+        <a class="header-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Шапка — Условия покупки">Записаться на просмотр</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <span>Условия покупки</span>
+      </nav>
+      <p class="eyebrow">Покупка дома</p>
+      <h1 class="section-title">Понятные условия покупки — <span class="title-accent">без сюрпризов</span></h1>
+      <p class="section-lead">Мы сопровождаем сделку на каждом этапе: от выбора участка до передачи ключей. Помогаем с ипотекой, документами и подбором оптимального способа оплаты.</p>
+    </div>
+  </section>
+
+  <section class="page-content">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Способы оплаты</p>
+        <h2 class="section-title">Выберите удобный <span class="title-accent">формат оплаты</span></h2>
+        <p class="section-lead">Подскажем, какой вариант подойдёт именно вам, и рассчитаем итоговую стоимость с учётом выбранного дома и участка.</p>
+      </div>
+
+      <div class="content-grid">
+        <article class="info-card">
+          <div class="info-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7H20V17H4V7Z" stroke="currentColor" stroke-width="1.5"/><path d="M4 10H20" stroke="currentColor" stroke-width="1.5"/><path d="M7 14H10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Ипотека</h3>
+          <p>Работаем с ведущими банками России. Помогаем подобрать программу, подготовить документы и сопровождать заявку до одобрения.</p>
+          <ul class="check-list">
+            <li>Семейная ипотека от 5%</li>
+            <li>Стандартные ипотечные программы</li>
+            <li>Консультация и сопровождение бесплатно</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7H21V17H3V7Z" stroke="currentColor" stroke-width="1.5"/><path d="M7 12H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Наличный расчёт</h3>
+          <p>Прямая оплата по договору. Прозрачная структура платежей, фиксация стоимости в документах и понятный график расчётов.</p>
+          <ul class="check-list">
+            <li>Фиксация условий в договоре</li>
+            <li>Поэтапная или единовременная оплата</li>
+            <li>Полный пакет закрывающих документов</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3H17V21H7V3Z" stroke="currentColor" stroke-width="1.5"/><path d="M10 7H14M10 11H14M10 15H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Сертификаты и субсидии</h3>
+          <p>Принимаем сертификаты переселенцев и другие законные формы оплаты, предусмотренные действующими программами.</p>
+          <ul class="check-list">
+            <li>Сертификаты переселенцев</li>
+            <li>Консультация по возможности применения</li>
+            <li>Помощь в подготовке документов</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8L12 4L17 8V20H7V8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 20V14H14.5V20" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Индивидуальный подбор</h3>
+          <p>Если у вас нестандартная ситуация — подберём комфортный сценарий покупки. Наша задача — сделать сделку понятной и безопасной.</p>
+          <ul class="check-list">
+            <li>Комбинирование способов оплаты</li>
+            <li>Подбор дома под ваш бюджет</li>
+            <li>Пошаговое сопровождение менеджера</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-content page-content-soft">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow">Этапы сделки</p>
+          <h2 class="section-title">От первого знакомства <span class="title-accent">до ключей от дома</span></h2>
+        </div>
+        <p class="section-lead">Процесс покупки прозрачен и понятен. Вы всегда знаете, что происходит сейчас и какой шаг следующий.</p>
+      </div>
+
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Консультация и подбор</h3>
+            <p>Вы оставляете заявку или звоните нам. Менеджер уточняет ваши пожелания, бюджет, состав семьи и подбирает подходящие дома и участки. При необходимости сразу подключаем специалиста по ипотеке.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Просмотр посёлка и дома</h3>
+            <p>Проводим экскурсию по «Хуторку»: показываем территорию, инфраструктуру, презентационный дом и доступные варианты. Вы можете спокойно всё осмотреть, задать вопросы и оценить атмосферу места.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Бронирование и подготовка документов</h3>
+            <p>Фиксируем выбранный дом и участок, согласовываем условия сделки. Помогаем собрать пакет документов, при необходимости — подаём заявку в банк и сопровождаем одобрение.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Договор и оплата</h3>
+            <p>Подписываем договор с прозрачными условиями и фиксируем стоимость. Оплата проходит удобным для вас способом: наличный расчёт, ипотека, сертификат или комбинация вариантов.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">05</div>
+          <div class="step-body">
+            <h3>Передача дома и поддержка</h3>
+            <p>Передаём дом, подписываем документы приёмки и отвечаем на вопросы по эксплуатации. Наша цель — чтобы переезд и жизнь в новом доме начались спокойно.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-content">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Документы</p>
+        <h2 class="section-title">Какие документы <span class="title-accent">обычно нужны</span></h2>
+        <p class="section-lead">Точный список зависит от способа покупки и выбранного банка. Менеджер подскажет актуальный перечень под вашу ситуацию.</p>
+      </div>
+
+      <div class="content-grid">
+        <article class="info-card">
+          <h3>При покупке за наличные</h3>
+          <ul class="check-list">
+            <li>Паспорт покупателя (всех собственников)</li>
+            <li>СНИЛС / ИНН (при необходимости)</li>
+            <li>Согласие супруга(и), если применимо</li>
+            <li>Доверенность, если сделку оформляет представитель</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>При покупке в ипотеку</h3>
+          <ul class="check-list">
+            <li>Паспорт и анкета заёмщика / созаёмщиков</li>
+            <li>Подтверждение дохода (по требованиям банка)</li>
+            <li>СНИЛС, документы на детей — для семейной ипотеки</li>
+            <li>Сертификат / документы по программе, если используется субсидия</li>
+          </ul>
+        </article>
+      </div>
+      <p class="catalog-note" style="margin-top:24px;">* Информация носит справочный характер и не является исчерпывающим перечнем. Точный список документов предоставит менеджер и банк.</p>
+    </div>
+  </section>
+
+  <section class="info-band">
+    <div class="container info-band-inner">
+      <div>
+        <p class="eyebrow eyebrow-light">Готовы сделать следующий шаг?</p>
+        <h2 class="section-title">Подберём дом и рассчитаем условия под ваш бюджет</h2>
+        <p class="section-lead">Запишитесь на просмотр — покажем посёлок, ответим на вопросы по ипотеке и документам.</p>
+      </div>
+      <div class="info-band-actions">
+        <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Страница условий покупки">Получить консультацию</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Хуторок</span>
+        </div>
+        <p class="footer-tagline">Коттеджный посёлок в Краснодаре. Пространство для вашей лучшей жизни.</p>
+        <p class="footer-legal">Информация на сайте не является публичной офертой. Актуальные цены и наличие уточняйте у менеджера.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Навигация</p>
+        <a href="index.html#about-village">О посёлке</a>
+        <a href="index.html#catalog">Дома</a>
+        <a href="index.html#developer">Застройщик</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Покупателям</p>
+        <a href="purchase.html">Условия покупки</a>
+        <a href="faq.html">Вопросы и ответы</a>
+        <a href="#" id="policy-link-footer">Политика конфиденциальности</a>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-nav-title">Связаться с нами</p>
+        <a class="footer-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <p class="footer-contact-line">sales@hutorok-krd.ru</p>
+        <p class="footer-contact-line">Краснодар, ул. Пригородная, 250</p>
+        <p class="footer-contact-line">Ежедневно 9:00–19:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «Хуторок». Все права защищены.</p>
+      <p>Сделано с заботой о вашей будущей жизни.</p>
+    </div>
+  </footer>
+  <!-- Modal: lead form -->
+  <div class="modal" id="lead-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Заявка</p>
+      <h3 class="form-card-title" id="modal-title">Запишитесь на просмотр посёлка</h3>
+      <p class="form-card-sub" id="modal-sub">Оставьте контакты — менеджер свяжется с вами, чтобы согласовать удобное время экскурсии и ответить на вопросы.</p>
+      <form class="lead-form" id="modal-form" novalidate>
+        <input type="hidden" name="source" id="modal-source" value="Страница условий покупки">
+        <input type="hidden" name="interest" id="modal-interest" value="">
+        <div class="field">
+          <label class="field-label" for="modal-name">Ваше имя</label>
+          <input class="field-input" type="text" id="modal-name" name="name" autocomplete="name" placeholder="Например, Анна" required>
+          <p class="field-error" id="modal-err-name" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-phone">Телефон</label>
+          <input class="field-input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <p class="field-error" id="modal-err-phone" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-comment">Комментарий <span class="field-optional">(необязательно)</span></label>
+          <textarea class="field-input field-textarea" id="modal-comment" name="comment" rows="3" placeholder="Что для вас важно: площадь, отделка, ипотека?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="modal-submit-btn">Получить консультацию</button>
+        <p class="microtext" id="modal-microtext">Бесплатная консультация, подбор под ваш бюджет и требования. Ни к чему не обязывает.</p>
+        <p class="form-status" id="modal-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: policy -->
+  <div class="modal" id="policy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="policy-title">
+    <div class="modal-overlay" id="policy-overlay"></div>
+    <div class="modal-dialog modal-dialog-wide">
+      <button class="modal-close" id="policy-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Документ</p>
+      <h3 class="form-card-title" id="policy-title">Политика обработки персональных данных</h3>
+      <div class="policy-text">
+        <p>Настоящая политика определяет порядок обработки персональных данных посетителей сайта коттеджного посёлка «Хуторок» (далее — Оператор).</p>
+        <p><strong>Какие данные мы собираем:</strong> имя, номер телефона, комментарий к заявке, а также технические данные (cookie, параметры браузера) при посещении сайта.</p>
+        <p><strong>Цель обработки:</strong> обработка заявок, обратная связь, консультация по объектам недвижимости и условиям покупки, улучшение работы сайта.</p>
+        <p><strong>Правовое основание:</strong> согласие пользователя, выраженное при отправке формы на сайте.</p>
+        <p><strong>Хранение и передача:</strong> данные хранятся на защищённых серверах и не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ, или когда это необходимо для оказания услуги (например, банку при оформлении ипотеки — только с вашего согласия).</p>
+        <p><strong>Ваши права:</strong> вы можете запросить уточнение, обновление или удаление своих персональных данных, написав на <a class="contact-link" href="mailto:sales@hutorok-krd.ru">sales@hutorok-krd.ru</a> или позвонив по телефону <a class="contact-link" href="tel:+78612005544">+7 (861) 200-55-44</a>.</p>
+        <p>Отправляя форму на сайте, вы подтверждаете согласие с настоящей политикой.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-cta" id="mobile-cta">
+    <a class="btn btn-primary btn-full js-open-modal" href="#lead-modal" data-source="Мобильная кнопка — Условия покупки">Получить консультацию</a>
+  </div>
+
+  <button class="to-top" id="to-top" aria-label="Наверх" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11L12 5L18 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

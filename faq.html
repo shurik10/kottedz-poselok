@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ответы на частые вопросы о коттеджном посёлке «Хуторок» в Краснодаре: коммунальные платежи, управление, сроки, гарантии, ипотека и инфраструктура.">
+  <title>Вопросы и ответы — Хуторок</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Хуторок — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Хуторок</span>
+        <span class="brand-sub">коттеджный посёлок</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="index.html#about-village">О посёлке</a>
+        <a href="index.html#catalog">Дома</a>
+        <a href="index.html#developer">Застройщик</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="purchase.html">Условия покупки</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <div class="header-cta">
+        <a class="header-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <a class="btn btn-primary btn-small js-open-modal" href="#lead-modal" data-source="Шапка — FAQ">Записаться на просмотр</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <span aria-hidden="true">/</span>
+        <span>Вопросы и ответы</span>
+      </nav>
+      <p class="eyebrow">FAQ</p>
+      <h1 class="section-title">Отвечаем на вопросы, <span class="title-accent">которые важны до покупки</span></h1>
+      <p class="section-lead">Собрали честные ответы о жизни в посёлке, коммунальных платежах, ипотеке и строительстве. Если не найдёте свой вопрос — просто позвоните или оставьте заявку.</p>
+    </div>
+  </section>
+
+  <section class="page-content">
+    <div class="container faq-layout">
+      <aside class="faq-aside">
+        <p class="eyebrow">Есть вопрос?</p>
+        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 40px);">Мы на связи и готовы помочь</h2>
+        <p class="section-lead">Покупка дома — большое решение. Нормально хотеть разобраться в деталях заранее. Мы спокойно ответим на все вопросы на консультации или во время просмотра.</p>
+
+        <div class="faq-contact-card">
+          <h3>Связаться с менеджером</h3>
+          <p>Позвоните нам или оставьте заявку — подскажем по дому, участку, ипотеке и документам.</p>
+          <a class="contact-link" href="tel:+78612005544">+7 (861) 200-55-44</a>
+          <p style="margin-top: 6px; margin-bottom: 18px; font-size: 13px; color: #7A7772;">Ежедневно с 9:00 до 19:00</p>
+          <a class="btn btn-primary btn-full js-open-modal" href="#lead-modal" data-source="Страница FAQ — карточка">Задать вопрос</a>
+        </div>
+      </aside>
+
+      <div class="faq-list" aria-label="Частые вопросы">
+        <article class="faq-item" id="q-utilities">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-utilities">
+            <span>Какие коммунальные платежи в посёлке?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-utilities" role="region">
+            <div class="faq-answer-inner">
+              <p>Коммунальные расходы в «Хуторке» обычно ниже, чем в городских домах сопоставимой площади. Это связано с энергоэффективной конструкцией домов и автономными инженерными системами, включая тепловые насосы.</p>
+              <p>Точная сумма зависит от площади дома, сезона и вашего сценария потребления. На просмотре мы покажем реальные ориентиры по эксплуатации и расскажем, как устроены системы.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-management">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-management">
+            <span>Кто управляет посёлком и обслуживает территорию?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-management" role="region">
+            <div class="faq-answer-inner">
+              <p>Посёлок обслуживается управляющей компанией. В зону ответственности входят содержание общих территорий, охрана и видеонаблюдение, обслуживание дорог, освещения, зон отдыха, детской и спортивной площадок, а также аквазоны.</p>
+              <p>Такой формат позволяет поддерживать порядок и единый стандарт среды без лишней нагрузки на жителей.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-timing">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-timing">
+            <span>Какие сроки строительства и готовности домов?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-timing" role="region">
+            <div class="faq-answer-inner">
+              <p>В продаже есть дома на разных стадиях готовности: от black box до полностью готовых вариантов с ремонтом. Это позволяет выбрать сценарий — въехать быстрее или взять дом на более ранней стадии и адаптировать под себя.</p>
+              <p>Актуальные сроки по конкретному дому менеджер назовёт при подборе, так как они зависят от выбранного лота и типа отделки.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-warranty">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-warranty">
+            <span>Какие гарантии даёт застройщик?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-warranty" role="region">
+            <div class="faq-answer-inner">
+              <p>Мы работаем официально, по договору, и фиксируем обязательства в документах. На конструктив и инженерные системы предусмотрены гарантийные обязательства.</p>
+              <p>Важно и то, что у застройщика есть реальный опыт: более 10 лет на рынке и свыше 35 000 м² построенного жилья. На просмотре можно обсудить технологии строительства и посмотреть готовые решения.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-ipoteka">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-ipoteka">
+            <span>Можно ли купить дом в ипотеку? Какие программы доступны?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-ipoteka" role="region">
+            <div class="faq-answer-inner">
+              <p>Да. Мы работаем с ведущими банками России и помогаем подобрать программу под вашу ситуацию. Доступны семейная ипотека от 5%, стандартные ипотечные программы, а также варианты с использованием сертификатов (например, сертификатов переселенцев).</p>
+              <p>Специалист по ипотеке бесплатно проконсультирует, подскажет по документам и поможет подать заявку.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-gas">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-gas">
+            <span>В домах есть газ? Как устроено отопление?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-gas" role="region">
+            <div class="faq-answer-inner">
+              <p>Дома в «Хуторке» спроектированы как энергоэффективные и автономные. Вместо газа используются современные инженерные решения, включая тепловые насосы. Это даёт стабильный комфорт и помогает снизить зависимость от внешних сетей.</p>
+              <p>На экскурсии мы подробно показываем, как устроены системы и какие расходы ожидаются в реальной эксплуатации.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-roads">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-roads">
+            <span>Какие дороги и подъезд к посёлку?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-roads" role="region">
+            <div class="faq-answer-inner">
+              <p>Внутри посёлка — бетонные дороги, готовые к эксплуатации с первого дня. Они не превращаются в грязь после дождя и не требуют постоянного «латания», как грунтовые или временные покрытия.</p>
+              <p>Посёлок расположен в Прикубанском округе Краснодара, с удобным выездом в город. Точный маршрут мы покажем при записи на просмотр.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-safety">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-safety">
+            <span>Насколько безопасно жить в посёлке с детьми?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-safety" role="region">
+            <div class="faq-answer-inner">
+              <p>«Хуторок» — закрытый коттеджный посёлок. Территория находится под видеонаблюдением, предусмотрен контроль доступа. Внутри нет транзитного транспорта и случайных людей.</p>
+              <p>Для семей с детьми есть благоустроенная детская и спортивная площадки, а также прогулочные зоны и аквазона — всё в пределах посёлка.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-finishing">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-finishing">
+            <span>Чем отличаются варианты отделки Black Box, White Box, Standard и Design?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-finishing" role="region">
+            <div class="faq-answer-inner">
+              <p><strong>Black Box</strong> — черновая подготовка: дом готов к чистовой отделке, вы сами выбираете материалы и стиль.</p>
+              <p><strong>White Box</strong> — предчистовая отделка: стены выровнены, стяжка готова, можно переходить к финишу.</p>
+              <p><strong>Standard</strong> — готовый дом с качественным нейтральным ремонтом, можно сразу въезжать.</p>
+              <p><strong>Design</strong> — авторский интерьер с премиальными материалами: вариант «заезжай и живи».</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="faq-item" id="q-viewing">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="a-viewing">
+            <span>Как проходит просмотр посёлка?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </button>
+          <div class="faq-answer" id="a-viewing" role="region">
+            <div class="faq-answer-inner">
+              <p>Вы оставляете заявку, менеджер связывается с вами и согласовывает удобное время. На месте мы показываем территорию, инфраструктуру, подъездные пути, презентационный дом и доступные варианты.</p>
+              <p>Экскурсия обычно занимает 1–1,5 часа. Это ни к чему не обязывает — вы просто получаете полную картину и ответы на свои вопросы.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-band">
+    <div class="container info-band-inner">
+      <div>
+        <p class="eyebrow eyebrow-light">Не нашли ответ?</p>
+        <h2 class="section-title">Приезжайте на просмотр — покажем всё своими глазами</h2>
+        <p class="section-lead">Личная экскурсия по посёлку даёт больше, чем любые фото. Мы ответим на вопросы и подберём дом под вашу семью.</p>
+      </div>
+      <div class="info-band-actions">
+        <a class="btn btn-primary js-open-modal" href="#lead-modal" data-source="Страница FAQ — нижний CTA">Записаться на просмотр</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L20 9V21H14V15H10V21H4V9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M9 10.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Хуторок</span>
+        </div>
+        <p class="footer-tagline">Коттеджный посёлок в Краснодаре. Пространство для вашей лучшей жизни.</p>
+        <p class="footer-legal">Информация на сайте не является публичной офертой. Актуальные цены и наличие уточняйте у менеджера.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Навигация</p>
+        <a href="index.html#about-village">О посёлке</a>
+        <a href="index.html#catalog">Дома</a>
+        <a href="index.html#developer">Застройщик</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#contacts">Контакты</a>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-nav-title">Покупателям</p>
+        <a href="purchase.html">Условия покупки</a>
+        <a href="faq.html">Вопросы и ответы</a>
+        <a href="#" id="policy-link-footer">Политика конфиденциальности</a>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-nav-title">Связаться с нами</p>
+        <a class="footer-phone" href="tel:+78612005544">+7 (861) 200-55-44</a>
+        <p class="footer-contact-line">sales@hutorok-krd.ru</p>
+        <p class="footer-contact-line">Краснодар, ул. Пригородная, 250</p>
+        <p class="footer-contact-line">Ежедневно 9:00–19:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 «Хуторок». Все права защищены.</p>
+      <p>Сделано с заботой о вашей будущей жизни.</p>
+    </div>
+  </footer>
+  <!-- Modal: lead form -->
+  <div class="modal" id="lead-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Заявка</p>
+      <h3 class="form-card-title" id="modal-title">Задайте вопрос или запишитесь на просмотр</h3>
+      <p class="form-card-sub" id="modal-sub">Оставьте контакты — менеджер свяжется с вами и поможет разобраться в деталях.</p>
+      <form class="lead-form" id="modal-form" novalidate>
+        <input type="hidden" name="source" id="modal-source" value="Страница FAQ">
+        <input type="hidden" name="interest" id="modal-interest" value="">
+        <div class="field">
+          <label class="field-label" for="modal-name">Ваше имя</label>
+          <input class="field-input" type="text" id="modal-name" name="name" autocomplete="name" placeholder="Например, Анна" required>
+          <p class="field-error" id="modal-err-name" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-phone">Телефон</label>
+          <input class="field-input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+          <p class="field-error" id="modal-err-phone" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="modal-comment">Ваш вопрос <span class="field-optional">(необязательно)</span></label>
+          <textarea class="field-input field-textarea" id="modal-comment" name="comment" rows="3" placeholder="Например: какие дома доступны в ипотеку?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="modal-submit-btn">Отправить вопрос</button>
+        <p class="microtext" id="modal-microtext">Бесплатная консультация. Ответим спокойно и по делу.</p>
+        <p class="form-status" id="modal-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: policy -->
+  <div class="modal" id="policy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="policy-title">
+    <div class="modal-overlay" id="policy-overlay"></div>
+    <div class="modal-dialog modal-dialog-wide">
+      <button class="modal-close" id="policy-close" aria-label="Закрыть окно" type="button">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <p class="form-card-eyebrow">Документ</p>
+      <h3 class="form-card-title" id="policy-title">Политика обработки персональных данных</h3>
+      <div class="policy-text">
+        <p>Настоящая политика определяет порядок обработки персональных данных посетителей сайта коттеджного посёлка «Хуторок» (далее — Оператор).</p>
+        <p><strong>Какие данные мы собираем:</strong> имя, номер телефона, комментарий к заявке, а также технические данные (cookie, параметры браузера) при посещении сайта.</p>
+        <p><strong>Цель обработки:</strong> обработка заявок, обратная связь, консультация по объектам недвижимости и условиям покупки, улучшение работы сайта.</p>
+        <p><strong>Правовое основание:</strong> согласие пользователя, выраженное при отправке формы на сайте.</p>
+        <p><strong>Хранение и передача:</strong> данные хранятся на защищённых серверах и не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ, или когда это необходимо для оказания услуги (например, банку при оформлении ипотеки — только с вашего согласия).</p>
+        <p><strong>Ваши права:</strong> вы можете запросить уточнение, обновление или удаление своих персональных данных, написав на <a class="contact-link" href="mailto:sales@hutorok-krd.ru">sales@hutorok-krd.ru</a> или позвонив по телефону <a class="contact-link" href="tel:+78612005544">+7 (861) 200-55-44</a>.</p>
+        <p>Отправляя форму на сайте, вы подтверждаете согласие с настоящей политикой.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-cta" id="mobile-cta">
+    <a class="btn btn-primary btn-full js-open-modal" href="#lead-modal" data-source="Мобильная кнопка — FAQ">Задать вопрос</a>
+  </div>
+
+  <button class="to-top" id="to-top" aria-label="Наверх" type="button">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11L12 5L18 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
